@@ -1,0 +1,146 @@
+/* General Layout */
+.app {
+  max-width: 700px;
+  margin: 50px auto;
+  padding: 30px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #f7f7f7;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: background 0.3s, color 0.3s;
+}
+
+.app.dark {
+  background: #1f1f1f;
+  color: #f5f5f5;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.mode-toggle {
+  padding: 8px 16px;
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  background-color: #007bff;
+  color: white;
+  transition: background 0.2s;
+}
+
+.mode-toggle:hover {
+  background-color: #0056b3;
+}
+
+/* Form */
+.task-form {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.task-form input, .task-form select {
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.task-form button {
+  padding: 10px 15px;
+  cursor: pointer;
+  border: none;
+  background-color: #28a745;
+  color: white;
+  border-radius: 6px;
+}
+
+.task-form button:hover {
+  background-color: #218838;
+}
+
+/* Task Info */
+.task-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.task-search {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* Task List */
+.task-list {
+  list-style: none;
+  padding: 0;
+}
+
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 15px;
+  margin-bottom: 10px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  transition: transform 0.2s;
+}
+
+.task-item.completed span:first-child {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.task-item:hover {
+  transform: translateY(-2px);
+}
+
+.task-item span:first-child {
+  cursor: pointer;
+  flex: 1;
+  text-align: left;
+}
+
+.task-item .priority-label {
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+.task-item.low {
+  border-left: 6px solid #28a745;
+}
+
+.task-item.medium {
+  border-left: 6px solid #ffc107;
+}
+
+.task-item.high {
+  border-left: 6px solid #dc3545;
+}
+
+.task-item button {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 6px;
+  background-color: #dc3545;
+  color: white;
+  cursor: pointer;
+}
+
+.task-item button:hover {
+  background-color: #a71d2a;
+}
