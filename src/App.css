@@ -81,12 +81,16 @@ header {
   gap: 8px;
 }
 
-.filters input, .filters select {
+.filters input,
+.filters select {
   padding: 8px;
   border-radius: 6px;
   border: 1px solid #ccc;
   color: inherit;
   background: inherit;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
 }
 
 /* 📋 Task List */
